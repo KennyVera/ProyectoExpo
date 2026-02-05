@@ -2,7 +2,7 @@
 const API_BASE_URL = 'http://localhost:8080/api';
 
 /**
- * Función auxiliar para manejar peticiones fetch con credenciales y errores
+ * Función auxiliar para manejar peticiones fetch con credenciales y errores que se puedan presentar
  */
 async function apiFetch(endpoint: string, options: RequestInit = {}) {
     const response = await fetch(`${API_BASE_URL}${endpoint}`, {
